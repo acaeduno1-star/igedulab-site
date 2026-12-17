@@ -1,7 +1,7 @@
 :root{--ink:#1b2033;--sub:#626a85;--bg:#f7f8fb;--card:#fff;--line:#e4e7ef;--accent:#ff7a45;--blue:#2f5bd8;--r:16px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:system-ui,-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
+body{display:flex;flex-direction:column;min-height:100vh;margin:0;font-family:system-ui,-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;-webkit-font-smoothing:antialiased}
 a{color:var(--blue);text-decoration:none}
 a:hover{text-decoration:underline}
 img{max-width:100%;display:block}
@@ -135,7 +135,9 @@ a.panel:hover{text-decoration:none;border-color:#cfd4e2}
 .faq details[open] summary::after{content:"−"}
 .faq details p{margin:0 0 16px;color:#3b4259}
 
-/* 바닥 */
+/* 바닥: 본문이 짧아도 화면 맨 아래에 */
+main{flex:1 0 auto}
+.foot{flex-shrink:0}
 .foot{border-top:1px solid var(--line);background:#fff;margin-top:40px;padding:32px 0 28px;font-size:14px}
 .foot-grid{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .foot p{margin:6px 0}
