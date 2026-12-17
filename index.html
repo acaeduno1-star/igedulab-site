@@ -5,115 +5,95 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="google-site-verification" content="NRQevsxluHGKxVE5LfP8cxIxYq7P6xfD8-8AU8cH6fA" />
 <title>IG EduLab</title>
-<meta name="description" content="IG EduLab — 일상을 조금 더 즐겁게 만드는 모바일 앱과 게임. Mobile apps and games from Seoul.">
-<link rel="icon" href="img/icon.png">
-<style>
-  :root{--ink:#1d2340;--sub:#5a6185;--bg:#f6f7fb;--card:#fff;--accent:#ff7a45;--line:#e3e6f0}
-  *{box-sizing:border-box}
-  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
-  a{color:#2f5bd8}
-  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
-  header{background:var(--card);border-bottom:1px solid var(--line)}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .logo{font-weight:800;font-size:22px;letter-spacing:-.3px}
-  .logo span{color:var(--accent)}
-  .lang button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;margin-left:4px;cursor:pointer;font:inherit;font-size:14px;color:var(--sub)}
-  .lang button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
-  .hero{padding:56px 0 40px}
-  .hero h1{font-size:clamp(28px,5vw,42px);line-height:1.25;margin:0 0 14px;letter-spacing:-.5px}
-  .hero p{font-size:18px;color:var(--sub);margin:0;max-width:640px}
-  section{padding:28px 0}
-  h2{font-size:24px;margin:0 0 16px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
-  .game-top{display:flex;gap:18px;align-items:center;margin-bottom:16px}
-  .game-top img{width:80px;height:80px;border-radius:20px}
-  .game-top h3{margin:0;font-size:22px}
-  .game-top p{margin:2px 0 0;color:var(--sub)}
-  .feature{width:100%;border-radius:12px;display:block;margin:6px 0 16px}
-  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
-  .shots img{width:100%;border-radius:12px;border:1px solid var(--line)}
-  @media(max-width:640px){.shots{grid-template-columns:repeat(2,1fr)}}
-  .links a{display:inline-block;margin-right:16px}
-  dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0}
-  dt{color:var(--sub)}
-  dd{margin:0}
-  footer{padding:32px 0 48px;color:var(--sub);font-size:14px}
-  html[lang=ko] [data-l=en],html[lang=en] [data-l=ko]{display:none!important}
-</style>
+<meta name="description" content="IG EduLab — 모바일 앱과 게임을 만드는 스튜디오. Mobile apps and games from Seoul.">
+<meta property="og:title" content="IG EduLab">
+<meta property="og:description" content="IG EduLab — 모바일 앱과 게임을 만드는 스튜디오. Mobile apps and games from Seoul.">
+<meta property="og:image" content="https://apps.acaeduno1.com/img/qed/banner-og.jpg">
+<link rel="icon" href="/img/favicon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<script>(function(){var l;try{l=localStorage.getItem('lang')}catch(e){}document.documentElement.lang=l||((navigator.language||'').indexOf('ko')===0?'ko':'en')})()</script>
 </head>
 <body>
-<header>
-  <div class="wrap">
-    <div class="logo">IG <span>EduLab</span></div>
-    <div class="lang"><button id="b-ko" onclick="setLang('ko')">한국어</button><button id="b-en" onclick="setLang('en')">English</button></div>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="/">IG <span>EduLab</span></a>
+    <nav class="nav"><a href="/#games"><span data-l="ko">게임</span><span data-l="en">Games</span></a><a href="/news/"><span data-l="ko">소식</span><span data-l="en">News</span></a><a href="/support/"><span data-l="ko">문의</span><span data-l="en">Support</span></a><a href="/community/"><span data-l="ko">커뮤니티</span><span data-l="en">Community</span></a></nav>
+    <div class="lang"><button data-set="ko">한국어</button><button data-set="en">EN</button></div>
   </div>
 </header>
+<main>
 
-<main class="wrap">
-  <div class="hero">
-    <h1 data-l="ko">일상을 조금 더<br>즐겁게 만드는 앱</h1>
-    <h1 data-l="en">Apps that make<br>everyday a little brighter.</h1>
-    <p data-l="ko">IG EduLab은 서울에서 모바일 앱과 게임을 만드는 1인 스튜디오입니다. 누구나 바로 쓸 수 있을 만큼 쉽고, 쓸수록 즐거워지는 앱을 만듭니다.</p>
-    <p data-l="en">IG EduLab is an independent studio in Seoul making mobile apps and games — simple enough for anyone to start right away, and more enjoyable the more you use them.</p>
+<section class="hero">
+  <img class="hero-bg" src="/img/qed/banner.webp" alt="">
+  <div class="hero-shade"></div>
+  <div class="wrap hero-in">
+    <span class="badge dev"><span data-l="ko">개발 중</span><span data-l="en">In development</span></span>
+    <h1><span data-l="ko">QED: 끝의 증명</span><span data-l="en">QED: Proof of the End</span></h1>
+    <p><span data-l="ko">숫자 카드로 식을 세워, 0이 사라진 세계를 되돌리는 수학 카드 RPG.</span><span data-l="en">A math card RPG — build equations from number cards to bring zero back to a world that lost it.</span></p>
+    <a class="btn" href="/qed/"><span data-l="ko">자세히 보기</span><span data-l="en">Learn more</span></a>
   </div>
-
-  <section id="apps">
-    <h2 data-l="ko">앱 · 게임</h2>
-    <h2 data-l="en">Apps &amp; Games</h2>
-    <div class="card">
-      <div class="game-top">
-        <img src="img/icon.png" alt="">
-        <div>
-          <h3 data-l="ko">탭탭월드</h3>
-          <h3 data-l="en">Tap Tap World</h3>
-          <p data-l="ko">원탭 미니게임 놀이공원 · Android</p>
-          <p data-l="en">A one-tap mini-game theme park · Android</p>
-        </div>
-      </div>
-      <img class="feature" data-l="ko" src="img/feature-ko.png" alt="탭탭월드">
-      <img class="feature" data-l="en" src="img/feature-en.png" alt="Tap Tap World">
-      <p data-l="ko">손가락 하나로 모든 놀이기구를 타는 놀이공원입니다. 탑 쌓기, 색 맞추기, 풍선 그네, 펭귄 미끄럼, 케이크 초 꽂기, 행성 점프, 리듬 정원까지 미니게임 7개가 놀이기구로 들어 있습니다. 게임에서 모은 것이 공원 지도를 바꾸고, 업데이트마다 새 놀이기구가 늘어납니다.</p>
-      <p data-l="en">A theme park where every ride takes just one finger. Seven mini-games — tower stacking, color matching, balloon swinging, penguin sliding, candle tossing, planet hopping and a rhythm garden — each one a ride. What you collect changes the park map, and new rides arrive with updates.</p>
-      <div class="shots" data-l="ko">
-        <img src="img/ko-1-map.jpg" alt=""><img src="img/ko-2-item.jpg" alt=""><img src="img/ko-7-haneultop.jpg" alt=""><img src="img/ko-8-bloombeat.jpg" alt="">
-      </div>
-      <div class="shots" data-l="en">
-        <img src="img/en-1-map.jpg" alt=""><img src="img/en-2-item.jpg" alt=""><img src="img/en-7-haneultop.jpg" alt=""><img src="img/en-8-bloombeat.jpg" alt="">
-      </div>
-      <p class="links" style="margin-top:16px">
-        <a href="taptapworld/privacy.html#ko" data-l="ko">개인정보처리방침</a>
-        <a href="taptapworld/privacy.html#en" data-l="en">Privacy Policy</a>
-      </p>
-    </div>
-  </section>
-
-  <section id="contact">
-    <h2 data-l="ko">회사 정보 · 문의</h2>
-    <h2 data-l="en">Company &amp; Contact</h2>
-    <div class="card">
-      <dl>
-        <dt data-l="ko">상호</dt><dt data-l="en">Company</dt>
-        <dd>IG EduLab</dd>
-        <dt data-l="ko">주소</dt><dt data-l="en">Address</dt>
-        <dd>3F, G121, 25, Deongneung-ro 82-gil, Nowon-gu, Seoul 01715, Republic of Korea</dd>
-        <dt data-l="ko">문의</dt><dt data-l="en">Email</dt>
-        <dd><a href="mailto:acaeduno1@gmail.com">acaeduno1@gmail.com</a></dd>
-      </dl>
-    </div>
-  </section>
+</section>
+<section class="wrap intro">
+  <h2><span data-l="ko">일상을 조금 더 즐겁게 만드는 앱과 게임</span><span data-l="en">Apps and games that make everyday a little brighter</span></h2>
+  <p class="muted"><span data-l="ko">IG EduLab은 서울에서 모바일 앱과 게임을 만드는 1인 스튜디오입니다.</span><span data-l="en">IG EduLab is an independent studio in Seoul making mobile apps and games.</span></p>
+</section>
+<section class="wrap" id="games">
+  <h2 class="sec"><span data-l="ko">게임</span><span data-l="en">Games</span></h2>
+  <div class="game-grid"><a class="game-card" href="/qed/">
+  <div class="game-banner"><img src="/img/qed/banner.webp" alt="" loading="lazy"></div>
+  <div class="game-meta">
+    <img class="icon" src="/img/qed/icon.webp" alt="">
+    <div><h3><span data-l="ko">QED: 끝의 증명</span><span data-l="en">QED: Proof of the End</span></h3><p class="muted"><span data-l="ko">수학 카드 RPG</span><span data-l="en">Math card RPG</span></p></div>
+    <span class="badge dev"><span data-l="ko">개발 중</span><span data-l="en">In development</span></span>
+  </div>
+  <p class="game-short"><span data-l="ko">숫자 카드로 식을 세워, 0이 사라진 세계를 되돌리는 수학 카드 RPG.</span><span data-l="en">A math card RPG — build equations from number cards to bring zero back to a world that lost it.</span></p>
+</a><a class="game-card" href="/taptapworld/">
+  <div class="game-banner"><img data-l="ko" src="/img/feature-ko.png" alt="" loading="lazy"><img data-l="en" src="/img/feature-en.png" alt="" loading="lazy"></div>
+  <div class="game-meta">
+    <img class="icon" src="/img/icon.png" alt="">
+    <div><h3><span data-l="ko">탭탭월드</span><span data-l="en">Tap Tap World</span></h3><p class="muted"><span data-l="ko">원탭 미니게임 놀이공원</span><span data-l="en">One-tap mini-game theme park</span></p></div>
+    <span class="badge soon"><span data-l="ko">출시 준비 중</span><span data-l="en">Coming soon</span></span>
+  </div>
+  <p class="game-short"><span data-l="ko">탭 하나로 즐기는 놀이공원. 미니게임 7개를 골라 타고, 레벨을 올려 새 놀이기구를 열어요.</span><span data-l="en">A theme park you play with one tap. Pick from seven mini-game rides and level up to open new ones.</span></p>
+</a></div>
+</section>
+<section class="wrap">
+  <div class="sec-row"><h2 class="sec"><span data-l="ko">최근 소식</span><span data-l="en">Latest news</span></h2><a href="/news/"><span data-l="ko">전체 보기 →</span><span data-l="en">All news →</span></a></div>
+  <div class="news-list"><a class="news-item" href="/news/2026-12-17-taptapworld-soon/" data-type="notice" data-game="taptapworld">
+  <span class="tag notice"><span data-l="ko">공지</span><span data-l="en">Notice</span></span>
+  <span class="tag game"><span data-l="ko">탭탭월드</span><span data-l="en">Tap Tap World</span></span>
+  <span class="news-title"><span data-l="ko">탭탭월드 출시를 준비하고 있어요</span><span data-l="en">Tap Tap World is coming soon</span></span>
+  <time>2026.12.17</time>
+</a><a class="news-item" href="/news/2026-12-17-site-open/" data-type="notice" data-game="">
+  <span class="tag notice"><span data-l="ko">공지</span><span data-l="en">Notice</span></span>
+  
+  <span class="news-title"><span data-l="ko">IG EduLab 사이트를 새로 단장했어요</span><span data-l="en">Our new website is open</span></span>
+  <time>2026.12.17</time>
+</a><a class="news-item" href="/news/2026-12-17-qed-in-development/" data-type="notice" data-game="qed">
+  <span class="tag notice"><span data-l="ko">공지</span><span data-l="en">Notice</span></span>
+  <span class="tag game"><span data-l="ko">QED: 끝의 증명</span><span data-l="en">QED: Proof of the End</span></span>
+  <span class="news-title"><span data-l="ko">새 게임 「QED: 끝의 증명」을 만들고 있어요</span><span data-l="en">Now in development — QED: Proof of the End</span></span>
+  <time>2026.12.17</time>
+</a></div>
+</section>
+<section class="wrap two">
+  <a class="panel" href="/support/"><h3><span data-l="ko">문의</span><span data-l="en">Support</span></h3><p class="muted"><span data-l="ko">자주 묻는 질문과 문의 방법</span><span data-l="en">FAQ and how to reach us</span></p></a>
+  <a class="panel" href="/community/"><h3><span data-l="ko">커뮤니티</span><span data-l="en">Community</span></h3><p class="muted"><span data-l="ko">디스코드에서 함께 이야기해요</span><span data-l="en">Join us on Discord</span></p></a>
+</section>
 </main>
-
-<footer class="wrap">© 2026 IG EduLab</footer>
-
-<script>
-  function setLang(l){
-    document.documentElement.lang=l;
-    document.getElementById('b-ko').className=l==='ko'?'on':'';
-    document.getElementById('b-en').className=l==='en'?'on':'';
-    try{localStorage.setItem('lang',l)}catch(e){}
-  }
-  var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
-  setLang(saved||((navigator.language||'').indexOf('ko')===0?'ko':'en'));
-</script>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div><div class="logo small">IG <span>EduLab</span></div>
+        <p class="muted">3F, G121, 25, Deongneung-ro 82-gil, Nowon-gu, Seoul 01715, Republic of Korea</p>
+        <p><a href="mailto:acaeduno1@gmail.com">acaeduno1@gmail.com</a></p></div>
+      <div class="foot-links">
+        <a href="/taptapworld/privacy.html"><span data-l="ko">탭탭월드 개인정보처리방침</span><span data-l="en">Tap Tap World Privacy Policy</span></a>
+      </div>
+    </div>
+    <p class="muted copy">© 2026 IG EduLab</p>
+  </div>
+</footer>
+<script src="/assets/site.js"></script>
 </body>
 </html>
