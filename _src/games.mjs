@@ -22,8 +22,8 @@ export const GAMES = [
       ],
       en: [
         'One day zero vanished from the world, and nothing that should end could end — numbers began to grow without limit.',
-        'As the commander, gather companions from six schools of mathematics and build equations from number cards to bring swelling enemies back to exactly zero. Expeditions are deck-building roguelikes where the path changes every run; the battles to protect your town are defense stages where you place companions to hold the line.',
-        'Primes, squares, logarithms and limits become companions and rules, and you meet them again naturally as the story unfolds. Six schools painted in watercolor, and the secret of the missing zero.',
+        'As the commander, gather companions from six schools of mathematics and build equations from number cards to bring each growing enemy back to exactly zero. Expeditions are deck-building roguelike runs that change every time; defending the village is a tower-defense battle where you place your companions.',
+        'Primes, squares, logarithms and limits become companions and rules you rediscover as the story unfolds — told in watercolor art.',
       ],
     },
     shots: [],
