@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IG EduLab</title>
+<meta name="description" content="IG EduLab — 누구나 한 번의 탭으로 즐기는 캐주얼 모바일 게임을 만듭니다. Casual one-tap mobile games.">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root{--ink:#1d2340;--sub:#5a6185;--bg:#f6f7fb;--card:#fff;--accent:#ff7a45;--line:#e3e6f0}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;color:var(--ink);background:var(--bg);line-height:1.65}
+  a{color:#2f5bd8}
+  .wrap{max-width:960px;margin:0 auto;padding:0 20px}
+  header{background:var(--card);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .logo{font-weight:800;font-size:22px;letter-spacing:-.3px}
+  .logo span{color:var(--accent)}
+  .lang button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 12px;margin-left:4px;cursor:pointer;font:inherit;font-size:14px;color:var(--sub)}
+  .lang button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .hero{padding:56px 0 40px}
+  .hero h1{font-size:clamp(28px,5vw,42px);line-height:1.25;margin:0 0 14px;letter-spacing:-.5px}
+  .hero p{font-size:18px;color:var(--sub);margin:0;max-width:640px}
+  section{padding:28px 0}
+  h2{font-size:24px;margin:0 0 16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+  .game-top{display:flex;gap:18px;align-items:center;margin-bottom:16px}
+  .game-top img{width:80px;height:80px;border-radius:20px}
+  .game-top h3{margin:0;font-size:22px}
+  .game-top p{margin:2px 0 0;color:var(--sub)}
+  .feature{width:100%;border-radius:12px;display:block;margin:6px 0 16px}
+  .shots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+  .shots img{width:100%;border-radius:12px;border:1px solid var(--line)}
+  @media(max-width:640px){.shots{grid-template-columns:repeat(2,1fr)}}
+  .links a{display:inline-block;margin-right:16px}
+  dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 18px;margin:0}
+  dt{color:var(--sub)}
+  dd{margin:0}
+  footer{padding:32px 0 48px;color:var(--sub);font-size:14px}
+  html[lang=ko] [data-l=en],html[lang=en] [data-l=ko]{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="logo">IG <span>EduLab</span></div>
+    <div class="lang"><button id="b-ko" onclick="setLang('ko')">한국어</button><button id="b-en" onclick="setLang('en')">English</button></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <h1 data-l="ko">한 번의 탭으로,<br>누구나 즐거운 게임</h1>
+    <h1 data-l="en">One tap.<br>Fun for everyone.</h1>
+    <p data-l="ko">IG EduLab은 서울에서 캐주얼 모바일 게임을 만드는 1인 스튜디오입니다. 짧은 틈에도 바로 즐길 수 있고, 오래 할수록 모으는 재미가 커지는 게임을 만듭니다.</p>
+    <p data-l="en">IG EduLab is an independent studio in Seoul making casual mobile games — quick to pick up in a spare minute, with more to collect the longer you play.</p>
+  </div>
+
+  <section id="games">
+    <h2 data-l="ko">게임</h2>
+    <h2 data-l="en">Games</h2>
+    <div class="card">
+      <div class="game-top">
+        <img src="img/icon.png" alt="">
+        <div>
+          <h3 data-l="ko">탭탭월드</h3>
+          <h3 data-l="en">Tap Tap World</h3>
+          <p data-l="ko">원탭 미니게임 놀이공원 · Android</p>
+          <p data-l="en">A one-tap mini-game theme park · Android</p>
+        </div>
+      </div>
+      <img class="feature" data-l="ko" src="img/feature-ko.png" alt="탭탭월드">
+      <img class="feature" data-l="en" src="img/feature-en.png" alt="Tap Tap World">
+      <p data-l="ko">손가락 하나로 모든 놀이기구를 타는 놀이공원입니다. 탑 쌓기, 색 맞추기, 풍선 그네, 펭귄 미끄럼, 케이크 초 꽂기, 행성 점프, 리듬 정원까지 미니게임 7개가 놀이기구로 들어 있습니다. 게임에서 모은 것이 공원 지도를 바꾸고, 업데이트마다 새 놀이기구가 늘어납니다.</p>
+      <p data-l="en">A theme park where every ride takes just one finger. Seven mini-games — tower stacking, color matching, balloon swinging, penguin sliding, candle tossing, planet hopping and a rhythm garden — each one a ride. What you collect changes the park map, and new rides arrive with updates.</p>
+      <div class="shots" data-l="ko">
+        <img src="img/ko-1-map.jpg" alt=""><img src="img/ko-2-item.jpg" alt=""><img src="img/ko-7-haneultop.jpg" alt=""><img src="img/ko-8-bloombeat.jpg" alt="">
+      </div>
+      <div class="shots" data-l="en">
+        <img src="img/en-1-map.jpg" alt=""><img src="img/en-2-item.jpg" alt=""><img src="img/en-7-haneultop.jpg" alt=""><img src="img/en-8-bloombeat.jpg" alt="">
+      </div>
+      <p class="links" style="margin-top:16px">
+        <a href="taptapworld/privacy.html#ko" data-l="ko">개인정보처리방침</a>
+        <a href="taptapworld/privacy.html#en" data-l="en">Privacy Policy</a>
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 data-l="ko">회사 정보 · 문의</h2>
+    <h2 data-l="en">Company &amp; Contact</h2>
+    <div class="card">
+      <dl>
+        <dt data-l="ko">상호</dt><dt data-l="en">Company</dt>
+        <dd>IG EduLab</dd>
+        <dt data-l="ko">주소</dt><dt data-l="en">Address</dt>
+        <dd>3F, G121, 25, Deongneung-ro 82-gil, Nowon-gu, Seoul 01715, Republic of Korea</dd>
+        <dt data-l="ko">문의</dt><dt data-l="en">Email</dt>
+        <dd><a href="mailto:acaeduno1@gmail.com">acaeduno1@gmail.com</a></dd>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">© 2026 IG EduLab</footer>
+
+<script>
+  function setLang(l){
+    document.documentElement.lang=l;
+    document.getElementById('b-ko').className=l==='ko'?'on':'';
+    document.getElementById('b-en').className=l==='en'?'on':'';
+    try{localStorage.setItem('lang',l)}catch(e){}
+  }
+  var saved=null;try{saved=localStorage.getItem('lang')}catch(e){}
+  setLang(saved||((navigator.language||'').indexOf('ko')===0?'ko':'en'));
+</script>
+</body>
+</html>
